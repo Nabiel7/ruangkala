@@ -10,7 +10,12 @@
     },
     "routes": [
         {
-            "handle": "filesystem"
+            "src": "/build/(.*)",
+            "dest": "/build/$1"
+        },
+        {
+            "src": "/(.*\\.(?:css|js|mjs|map|png|jpg|jpeg|gif|svg|ico|webp|avif|woff|woff2|ttf|eot|otf|json|txt|xml|pdf|mp4|webm))",
+            "dest": "/$1"
         },
         {
             "src": "/(.*)",
